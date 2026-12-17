@@ -1,5 +1,5 @@
-# muse-skills
+# muse-website-skills
 
-A visual dashboard for Muse skills: inventory, categories, health, search, filters, and favorites.
+Painel visual das skills do Muse: inventário, categorias, saúde, busca, filtros e favoritos.
 
-Generated from the read-only inventory provided by the `muse-skill-manager` skill (66 skills: 58 system-default, 8 custom). A static site with no build process required: simply open `index.html` or host it on Vercel (using the "Other" framework preset, with no build command).
+Gerado a partir do inventário somente leitura da skill `muse-skill-manager` (66 skills: 58 do sistema, 8 customizadas). Site estático, sem build: abra `index.html` ou hospede na Vercel (Framework Preset: Other, sem comando de build).
