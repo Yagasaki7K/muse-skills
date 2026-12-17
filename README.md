@@ -1,4 +1,4 @@
-# muse-website-skills
+# muse-skills
 
 A visual dashboard for Muse skills: inventory, categories, health, search, filters, and favorites.
 
